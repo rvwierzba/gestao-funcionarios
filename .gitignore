@@ -1,0 +1,23 @@
+# Arquivos compilados
+bin/
+*.class
+target/
+build/
+
+# Dependências
+lib/
+*.jar
+
+# VS Code
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
